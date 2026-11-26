@@ -1096,7 +1096,7 @@ td.gssb_a {
 button#bp-toggle-chat {
 	float: right;
 	margin-top: -5rem;
-	margin-right: -39rem;
+	margin-right: -54rem;
 	border: none;
 	background-color: inherit;
 }
@@ -1144,7 +1144,7 @@ dl.navigating dt {
 		margin-left: 10rem;
 		min-width: 10rem;
 	}
-	button#bp-toggle-chat {
+	aside#chat {
 		float: none;
 		margin-top: 0;
 	}
@@ -1244,7 +1244,7 @@ dl.navigating dt {
 		min-width: 10rem;
 	}
 	
-	button#bp-toggle-chat {
+	aside#chat {
 		float: none;
 		margin-top: 0;
 	}
