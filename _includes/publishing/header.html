@@ -4,7 +4,7 @@
 	{% capture path %}/publishing/{{ page.language }}/{% endcapture %}
 {% endif %}
 <header>
-	<a href="#main" id="skip-main">{{ site.data[page.language].ui.header.skip }}</a>
+	<!-- <a href="#main" id="skip-main">{{ site.data[page.language].ui.header.skip }}</a> -->
 	<h1>
 		<a href="{{ path }}" class="home-link"><img class="logo" src="/graphics/daisy_high.jpg"
 				alt="{{ site.data[page.language].ui.header.logo }}"> {{ site.data[page.language].ui.kb_name.publishing }}</a>
@@ -29,6 +29,7 @@
 					const chat_img = document.getElementById('chat-img');
 					
 					const chat_root = document.getElementById('fab-root');
+					const chat_head = chat_root.shadowRoot.querySelector('div.bpHeaderContentInfo');
 					const chat_box = chat_root.shadowRoot.querySelector('textarea.bpComposerInput');
 					const chat_close = chat_root.shadowRoot.querySelector('div.bpHeaderContentActionsContainer > svg');
 					
@@ -57,12 +58,33 @@
 						}
 					}
 					
+					const skip_link = document.createElement('a');
+						skip_link.href = '#';
+						skip_link.innerHTML = 'Ask a question';
+						skip_link.classList.add('chat-skip');
+						
+					skip_link.addEventListener('click', () => {
+						chat_box.focus();
+					});
+					
+					chat_head.appendChild(skip_link);
+					
 					const style = document.createElement('style');
 						style.id = 'custom-bp-styles';
 						style.textContent = `
 .bpMessageListContainer {
 	scrollbar-width: thin !important;
 	scrollbar-color: #888888 #f1f1f1 !important;
+}
+
+a.chat-skip {
+	clip-path: inset(100%);
+	clip: rect(1px, 1px, 1px, 1px);
+	height: 1px;
+	overflow: hidden;
+	position: absolute;
+	white-space: nowrap;
+	width: 1px;
 }
 `;
 					chat_root.shadowRoot.appendChild(style);
