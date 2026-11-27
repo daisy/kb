@@ -12,7 +12,7 @@
 	{% include publishing/search.html %}
 	
 	{% if page.language == "en" %}
-	<aside role="region" aria-label="Chat" id="chat">
+	<section aria-label="Chat" id="chat">
 		<button id="bp-toggle-chat" title="Chat" aria-expanded="false" aria-haspopup="dialog"><img id="chat-img" src="/graphics/chat.png" width="40" alt="Open chat"/></button>
 		
 		<script>
@@ -92,6 +92,6 @@ a.chat-skip {
 				}, 1000);
 			});
 		</script>
-	</aside>
+	</section>
 	{% endif %}
 </header>	
