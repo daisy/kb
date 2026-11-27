@@ -32,6 +32,7 @@
 					const chat_head = chat_root.shadowRoot.querySelector('div.bpHeaderContentInfo');
 					const chat_box = chat_root.shadowRoot.querySelector('textarea.bpComposerInput');
 					const chat_close = chat_root.shadowRoot.querySelector('div.bpHeaderContentActionsContainer > svg');
+					const chat_emojis = chat_root.shadowRoot.querySelector('div.bpComposerEmojiPickerContainer');
 					
 					chat_btn.addEventListener("click", () => {
 						setTimeout(() => {
@@ -59,15 +60,18 @@
 					}
 					
 					const skip_link = document.createElement('a');
-						skip_link.href = '#';
+						skip_link.href = '#bp-toggle-chat';
 						skip_link.innerHTML = 'Ask a question';
 						skip_link.classList.add('chat-skip');
 						
-					skip_link.addEventListener('click', () => {
+					skip_link.addEventListener('click', function(event) {
+						event.preventDefault();
 						chat_box.focus();
 					});
 					
 					chat_head.appendChild(skip_link);
+					
+					chat_emojis.setAttribute('hidden','');
 					
 					const style = document.createElement('style');
 						style.id = 'custom-bp-styles';
