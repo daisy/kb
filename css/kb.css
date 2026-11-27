@@ -1093,10 +1093,13 @@ td.gssb_a {
 
 /* chat bot */
 
-button#bp-toggle-chat {
+section#chat {
 	float: right;
 	margin-top: -5rem;
-	margin-right: -54rem;
+	margin-right: -39rem;
+}
+
+button#bp-toggle-chat {
 	border: none;
 	background-color: inherit;
 }
@@ -1144,7 +1147,7 @@ dl.navigating dt {
 		margin-left: 10rem;
 		min-width: 10rem;
 	}
-	aside#chat {
+	section#chat {
 		float: none;
 		margin-top: 0;
 	}
@@ -1244,7 +1247,7 @@ dl.navigating dt {
 		min-width: 10rem;
 	}
 	
-	aside#chat {
+	section#chat {
 		float: none;
 		margin-top: 0;
 	}
