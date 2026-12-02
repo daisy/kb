@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", () => {
 	setTimeout(() => {
 		const chat_container = document.getElementById('chat');
@@ -109,11 +110,23 @@ div.bpMessageContainer:has(.bpMessageBlocksButton) {
 		/* watch for new writes to the chat viewport */
 		
 		const observer = new MutationObserver((mutationsList) => {
+			
 			for (let mutation of mutationsList) {
+				
 				if (mutation.type === 'childList') {
+				
 					mutation.addedNodes.forEach((node) => {
+						
 						if (node.nodeType === Node.ELEMENT_NODE) {
+						
 							addChatMessageARIA(node);
+							
+							/* set to current */
+							const ex_current = chat_view.querySelector('div[aria-current]');
+							if (ex_current) {
+								ex_current.removeAttribute('aria-current');
+							}
+							node.setAttribute('aria-current', 'true');
 						}
 					});
 				}
