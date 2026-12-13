@@ -6,22 +6,8 @@ category: ['script']
 canonical: https://kb.daisy.org/publishing/docs/script/controls.html
 appliesTo: ['Audiobooks*','EPUB3']
 layout: publishing/pages/topic
+css: custom
 ---
-
-<style>
-	div#sc015-ex01-controls {
-		margin-left: 5em;
-		padding: 0.2em;
-		width: 7em;
-		text-align: center;
-		border: 1px solid rgb(0, 0, 0);
-		background-color: rgb(243, 243, 243)
-	}
-	
-	div#sc015-ex01-controls img {
-		display: inline;
-	}
-</style>
 
 <section id="summary">
 	<h3>Summary</h3>
@@ -141,9 +127,9 @@ function controlPlayback(action) {
 		<div id="ex01-controls">
 			<img src="../graphics/aria/play.png" width="32" height="32" id="start" alt="Start"
 				role="button" aria-disabled="false" tabindex="0" onclick="controlPlayback('start')"
-				onkeypress="if (event.keyCode==32||event.keyCode==13) { controlPlayback('start'); }" />
+				onkeypress="if (event.keyCode==32||event.keyCode==13) { controlPlayback('start'); }" >
 			<img src="../graphics/aria/stop-disabled.png" width="32" height="32" id="stop"
-				alt="Stop" role="button" aria-disabled="true" tabindex="0" />
+				alt="Stop" role="button" aria-disabled="true" tabindex="0" >
 		</div>
 		<script>
 			//<![CDATA[

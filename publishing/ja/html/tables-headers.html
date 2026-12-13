@@ -7,17 +7,8 @@ canonical: https://kb.daisy.org/publishing/ja/html/tables-header.html
 appliesTo: ['Audiobooks*','EPUB3','EPUB2']
 related: ['html-table-basics','html-table-scope','html-table-layout']
 layout: publishing/pages/topic
+css: custom
 ---
-
-
-<style>
-	table {
-		width: 80%;
-	}
-	td {
-		text-align: center;
-	}
-</style>
 
 <section id="summary">
 	<h3>要約</h3>
@@ -47,7 +38,7 @@ layout: publishing/pages/topic
 		
 		<p>このような表は、見出しを行の先頭にして、追加のマークアップをしなくて済むように再構成した方が良いでしょう。</p>
 		
-		<table>
+		<table class="tables">
 			<tr>
 				<th id="van">Vancouver</th>
 				<th id="cal">Calgary</th>
@@ -123,7 +114,7 @@ layout: publishing/pages/topic
 		
 		<p><code>headers</code>属性を使用すると、見出しの順序を並べ替えて、別の順序で読み取ることができます (たとえば、スコープで進む場合のデフォルトの「1950 Gondor female」ではなく、「Gondor female 1950」など)。</p>
 		
-		<table>
+		<table class="tables">
 			<thead>
 				<tr>
 					<th></th>

@@ -10,7 +10,9 @@ layout: publishing/default
 {% endif %}
 
 <div id="col-wrapper">
-	{% include publishing/page_toc.html%}
+	{% unless site.epub %}
+		{% include publishing/page_toc.html%}
+	{% endunless %}
 	
 	<div id="body">
 		{% unless page.allTopics %}
@@ -26,8 +28,12 @@ layout: publishing/default
 		
 		{{content}}
 		
+		{% unless site.epub %}
 		<p class="backtotop"><a href="#">{{ site.data[page.language].ui.footer.top }}</a></p>
+		{% endunless %}
 	</div>
 	
-	{% include publishing/categories.html%}
+	{% unless site.epub %}
+		{% include publishing/categories.html%}
+	{% endunless %}
 </div>

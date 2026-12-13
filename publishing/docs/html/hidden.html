@@ -7,83 +7,9 @@ canonical: https://kb.daisy.org/publishing/docs/html/hidden.html
 appliesTo: ['Audiobooks*','EPUB3','EPUB2']
 addh4: true
 layout: publishing/pages/topic
+css: custom
 ---
 
-<style>
-	.summary {
-		font-size: 1.6rem;
-		float: right;
-		margin-left: 5rem;
-		border: 0.2rem solid rgb(220,235,255);
-		background-color: rgb(250,250,250);
-	}
-	.summary h5 {
-		text-indent: 1rem;
-		margin: 0;
-		background-color: rgb(240,240,240);
-		font-weight: normal;
-		color: rgb(0,0,0)
-	}
-	.summary ul {
-		list-style-type: none;
-		margin-left: 0;
-		padding: 0 1.2rem;
-	}
-	.summary .hd {
-		display: inline-block;
-		width: 10rem;
-		font-weight: bold;
-	}
-	.clip {
-		clip-path: inset(100%);
-		clip: rect(1px, 1px, 1px, 1px);
-		height: 1px;
-		overflow: hidden;
-		position: absolute;
-		white-space: nowrap;
-		width: 1px;
-	}
-	.zero-height-width {
-		height: 0;
-		width: 0;
-	}
-	.display-none {
-		display: none;
-	}
-	.visibility-hidden {
-		visibility: hidden;
-	}
-	.negative-indent {
-		text-indent: -9999px;
-	}
-	.abs-negative-indent {
-		text-indent: -9999px;
-		position: absolute;
-	}
-	.abs-position {
-		position: absolute;
-		left: -9999px;
-	}
-	.transparent {
-		opacity: 0;
-	}
-	.scale {
-		transform: scale(0);
-	}
-	.translate {
-		transform: translate(-9999px,0);
-	}
-	.color-match {
-		color: rgb(255,255,255);
-		background-color: rgb(255,255,255);
-	}
-	.white {
-		background-color: rgb(255,255,255);
-	}
-	ul.q {
-		list-style-type: none;
-	}
-</style>
 <script>
 	function toggleCSS(elem_id, class_name) {
 		var elem = document.getElementById(elem_id);
@@ -211,7 +137,7 @@ layout: publishing/pages/topic
 		<p>It is not required that the content begin in a collapsed state. By adding the
 			<code>open</code> attribute, the content will initially be expanded (the attribute is also
 			a boolean, like <a href="#hidden">the <code>hidden</code> attribute</a>, so its value is
-			either an empty string or the value <code>open</code>).
+			either an empty string or the value <code>open</code>).</p>
 			
 		<figure id="ex-details-02">
 			<figcaption>
@@ -501,7 +427,7 @@ transform: scale(0);
 			<p>This paragraph appears.</p>
 			<p id="scale-test" class="scale">While this one is scaled.</p>
 			<p>So there is space between.</p>
-			<p><input type="button" value="Toggle Scaling" onclick="toggleCSS('scale-test','scale')"/></p>
+			<p><input type="button" value="Toggle Scaling" onclick="toggleCSS('scale-test','scale')"></p>
 		</figure>
 		
 		<p>Using the <code>translate</code> transform is similar in effect to <a href="#abs-pos">absolute
@@ -532,7 +458,7 @@ transform: scale(0);
 			<p>This paragraph appears.</p>
 			<p id="translate-test" class="translate">While this one is translated off screen.</p>
 			<p>So there is space between.</p>
-			<p><input type="button" value="Toggle Translation" onclick="toggleCSS('translate-test','translate')"/></p>
+			<p><input type="button" value="Toggle Translation" onclick="toggleCSS('translate-test','translate')"></p>
 		</figure>
 		
 		<p>Similar to the <code>opacity</code>, the primary issues with using <code>transform</code> is
@@ -575,7 +501,7 @@ transform: scale(0);
    not&lt;/span> but now with space.&lt;/p></code></pre>
 			<p class="figlabel">Demo:</p>
 			<p>This is the visible text<span id="vis-test" class="visibility-hidden"> and this is not</span> but now with space.</p>
-			<p><input type="button" value="Toggle Visibility" onclick="toggleCSS('vis-test','visibility-hidden')"/></p>
+			<p><input type="button" value="Toggle Visibility" onclick="toggleCSS('vis-test','visibility-hidden')"></p>
 		</figure>
 		
 		<p>The property is more commonly used on the Web to avoid the other content on the page shifting
@@ -674,7 +600,7 @@ transform: scale(0);
 			<p>This paragraph appears.</p>
 			<p id="neg-test" class="negative-indent">While this one is pushed off screen.</p>
 			<p>But the space the element occupied remains.</p>
-			<p><input type="button" value="Toggle Indent" onclick="toggleCSS('neg-test','negative-indent')"/></p>
+			<p><input type="button" value="Toggle Indent" onclick="toggleCSS('neg-test','negative-indent')"></p>
 		</figure>
 		
 		<p>Even among CSS techniques, negative indents tends to be particularly unreliable. It has been
@@ -691,7 +617,7 @@ transform: scale(0);
 			<p id="indent-note-hd" class="label">Note</p>
 			<p>A similar technique employing an indent of <code>100%</code> to push the code off-screen
 				in the other direction has also been suggested for browsers, but this will also fail in
-				reading systems that prevent content from being positioned off-screen.
+				reading systems that prevent content from being positioned off-screen.</p>
 		</div>
 	</section>
 	
@@ -1078,14 +1004,14 @@ function revealResult(correct) {
 			href="https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/hidden">hidden</a></li>
 		<li>HTML &#8212; <a
 				href="https://html.spec.whatwg.org/multipage/interaction.html#the-hidden-attribute">The
-					<code>hidden</code> attribute</a>
+					<code>hidden</code> attribute</a></li>
 		<li>HTML &#8212; <a
 			href="https://html.spec.whatwg.org/multipage/interactive-elements.html#the-details-element"
-				>The <code>details</code> element</a>
+				>The <code>details</code> element</a></li>
 		<li>WCAG 2.1 &#8212; <a href="https://www.w3.org/WAI/WCAG22/Techniques/css/C7">Using CSS to hide a
 				portion of the link text</a></li>
 		<li>CSS &#8212; <a href="https://www.w3.org/TR/css-masking-1/#the-clip-path">Clipping Shape: the
-			clip-path property</a>
+			clip-path property</a></li>
 		<li>CSS &#8212; <a href="https://www.w3.org/TR/CSS22/visudet.html#the-height-property">Content
 			height: the 'height' property</a></li>
 		<li>CSS &#8212; <a href="https://www.w3.org/TR/CSS22/visudet.html#the-width-property">Content

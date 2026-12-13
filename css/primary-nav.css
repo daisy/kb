@@ -121,8 +121,7 @@ div.col-wrapper {
 /* zoom and mobile fixes */
 
 @media screen and (max-width: 600px),
-@media only screen
-	and (max-device-width: 480px) {
+only screen and (max-width: 480px) {
   
 	nav#toc {
 		margin: 2em 0 0 2em;

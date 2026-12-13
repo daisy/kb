@@ -6,5 +6,7 @@ layout: publishing/default
 	<div id="body" class="two-col">
 		{{ content }}
 	</div>
-	{% include publishing/categories.html %}
+	{% unless site.epub %}
+		{% include publishing/categories.html %}
+	{% endunless %}
 </div>

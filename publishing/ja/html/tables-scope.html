@@ -6,16 +6,8 @@ category: ['html']
 canonical: https://kb.daisy.org/publishing/ja/html/tables-scope.html
 appliesTo: ['Audiobooks*','EPUB3','EPUB2']
 layout: publishing/pages/topic
+css: custom
 ---
-
-<style>
-	table {
-		width: 80%;
-	}
-	td {
-		text-align: center;
-	}
-</style>
 
 <section id="summary">
 	<h3>要約</h3>
@@ -41,7 +33,7 @@ layout: publishing/pages/topic
 		
 		<p>この例では、表は時間の経過に伴う人口の変化を示しています。表は架空の地域ごとにセクションに分割されているため、各セクションの見出しにスコープ「<code>rowgroup</code>」が適用され、グループ内のすべてのセルに関連付けられます（各<code>tbody</code>要素は新しいグループを定義します）。</p>
 		
-		<table>
+		<table class="tables">
 			<thead>
 				<tr>
 					<th></th>

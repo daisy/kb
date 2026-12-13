@@ -4,39 +4,11 @@ language: en
 description: Latest updates to the Accessible Publishing Knowledge Base
 canonical: https://kb.daisy.org/publishing/docs/new/
 layout: publishing/pages/blank
+css: custom
 ---
 
-<style>
-	div#archive {
-		font-weight: bold;
-		text-transform: uppercase;
-		border-top: 0.1rem solid rgb(200, 200, 200);
-		border-bottom: 0.1rem solid rgb(200, 200, 200);
-		padding-top: 1rem;
-		padding-bottom: 1rem;
-	}
-	div#archive ol {
-		list-style-type: '-  ';
-	}
-	a.rss {
-		width: 24px;
-		display: block;
-		position: absolute;
-		top: 7.5rem;
-		left: 28.3rem;
-	}
-	
-	@media screen and (max-width: 600px) {
-		a.rss {
-			position: relative;
-			top: unset;
-			left: unset;
-		}
-	}
-</style>
-
 <section id="new" aria-label="List of Updates">
-	<a class="rss" href="feed.xml"><img height="24" src="/graphics/rss.png" alt="RSS feed"/></a>
+	<a class="rss" href="feed.xml"><img height="24" src="/graphics/rss.png" alt="RSS feed"></a>
 	
 	<p>This page is continuously updated to reflect significant changes to the DAISY Accessible Publishing
 		Knowledge Base.</p>
@@ -55,9 +27,10 @@ layout: publishing/pages/blank
 				<p>The EPUB Accessibility 1.2 specification is now a W3C Candidate Recommendation and will
 					soon become a final Recommendation. The knowledge base has been updated to reflect the
 					latest changes to the standard. In particular, the <code>accessModeSufficient</code>
-					property is now required and the <code>accessMode</Code> property is only recommended.</p>
+					property is now required and the <code>accessMode</code> property is only recommended.</p>
 				<p>For more information on the standard, refer to the <a href="../conformance/epub.html">EPUB
 						Accessibility</a> page in the knowledge base.</p>
+			</dd>
 			<dt>June 29, 2026 — Image description techniques updated</dt>
 			<dd>
 				<p>The <a href="../html/images-desc.html">image description techniques</a> have been updated to

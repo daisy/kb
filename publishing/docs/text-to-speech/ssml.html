@@ -121,7 +121,7 @@ layout: publishing/pages/topic
 		pronounce complex word and number forms, etc.</p>
 
 	<p>To use the SSML attributes, you must first declare the SSML namespace. The declaration is typically
-		made once per document on the root <code>html</code> element. (See <a href="#ex01">Example
+		made once per document on the root <code>html</code> element. (See <a href="#ex-01">Example
 		1</a>.)</p>
 
 	<p>A default alphabet is also typically defined once on the root <code>html</code> element, as it is
@@ -129,7 +129,7 @@ layout: publishing/pages/topic
 			<code>ssml:alphabet</code> attribute to the root ensures that all instance of the
 			<code>ssml:ph</code> attribute have an in-scope alphabet defined. It is an error to define a
 		pronunciation in an <code>ssml:ph</code> attribute without an in-scope alphabet, and will result in
-		rendering errors. (See <a href="#ex01">Example 1</a>.)</p>
+		rendering errors. (See <a href="#ex-01">Example 1</a>.)</p>
 
 	<p>When an <code>ssml:ph</code> attribute is encountered, it's value is passed to the text-to-speech
 		(TTS) engine in place of the element's content, providing the lowest-level override. The

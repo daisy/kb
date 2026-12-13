@@ -16,20 +16,30 @@
 	<head>
 		{% include publishing/head.html %}
 		
-		{% if page.language == "en" %}
+		{% unless site.epub %}
+			{% if page.language == "en" %}
 		<script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"></script>
 		<script src="https://files.bpcontent.cloud/2026/08/17/13/20260817131327-SBLD064K.js" defer></script>
-		{% endif %}
+			{% endif %}
+		{% endunless %}
 	</head>
 
 	<body>
-		{% include publishing/header.html %}
+		{% unless site.epub %}
+			{% include publishing/header.html %}
+		{% endunless %}
 		
 		<main id="main" class="{{ classes }}">
-			{% include publishing/support.html %}
+			{% unless site.epub %}
+				{% include publishing/support.html %}
+			{% endunless %}
+				
 			{{content}}
 		</main>
 		
-		{% include publishing/footer.html %}
+		
+		{% unless site.epub %}
+			{% include publishing/footer.html %}
+		{% endunless %}
 	</body>
 </html>

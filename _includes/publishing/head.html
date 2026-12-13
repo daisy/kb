@@ -6,6 +6,7 @@
 
 <link rel="canonical" href="{{ page.canonical }}">
 
+{% unless site.epub %}
 <script async="" src="//cse.google.com/adsense/search/async-ads.js"></script>
 <script src="https://smart.daisy.org/js/sponsor.js"></script>
 
@@ -27,6 +28,7 @@
 		kb.initialize();
 	}
 </script>
+{% endunless %}
 
 <link rel="stylesheet" href="/css/kb.css">
 <link rel="stylesheet" href="/css/sponsor.css">
@@ -44,6 +46,11 @@
 <link rel="stylesheet" href="/css/topics.css">
 {% endif %}
 
-{% include google.html %}
-
-{% include favicon.html %}
+{% if page.css and page.css == 'custom' %}
+	<link rel="stylesheet" href="/css/custom.css">
+{% endif %}
+	
+{% unless site.epub %}
+	{% include google.html %}
+	{% include favicon.html %}
+{% endunless %}
