@@ -1,7 +1,7 @@
 module Jekyll
   module TopicFilter
     def format_breadcrumb_link(label, path)
-    	"<a href=\"#{path}index.html\" class=\"breadcrumb\">#{label}</a>"
+    	"<a href=\"#{path}\" class=\"breadcrumb\">#{label}</a>"
     end
     
     def format_topic_li(topic, path)

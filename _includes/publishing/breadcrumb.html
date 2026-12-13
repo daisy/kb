@@ -5,11 +5,17 @@
 		{% assign cat = page.category[i] %}
 		{% if i > 0 %} - {% endif %}
 		{% if i < 2 %}
-			{{ site.data[page.language].topics[cat].title | format_breadcrumb_link: path[i] }}
+			{% assign url = path[i] | append: "index.html" %}
+			{{ site.data[page.language].topics[cat].title | format_breadcrumb_link: url }}
 		{% else %}
 			{% assign parent_ref = i | minus: 1 %}
 			{% assign parent = page.category[parent_ref] %}
-			{{ site.data[page.language].topics[parent].categories[cat].title | format_breadcrumb_link: path[i] }}
+			{% if page.category_root %}
+				{% assign url = path[i] | append: page.category_root} %}
+			{% else %}
+				{% assign url = path[i] | append: "index.html" %}
+			{% endif %}
+			{{ site.data[page.language].topics[parent].categories[cat].title | format_breadcrumb_link: url }}
 		{% endif %}
 	{% endfor %}
 </div>
