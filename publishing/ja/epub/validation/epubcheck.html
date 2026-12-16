@@ -159,7 +159,7 @@ ERROR(RSC-005): 30/accessible_epub_3.epub/EPUB/ch01.xhtml(91,19): Error while pa
 		
 		<p>過去には、<a href="https://www.w3.org/TR/WCAG2/#parsing">達成基準 4.1.1</a>は、支援技術による文書処理能力に影響を与える可能性のあるHTML解析エラー（整形エラーなど）の包括的な基準として使用されていました。最新のHTML解析では、これらの整形エラーの処理方法が標準化されているため、4.1.1 は常に適合性評価に合格します。上記のような出版物のアクセシビリティに影響を与える解析エラーは、他の達成基準でカバーされており、より適切な達成基準に基づいて報告されるべきです。</p>
 		
-		<p>詳細については、<a href="../../wcag/parsing.html">達成基準 4.1.1 の説明</a>を参照してください。</p>
+		<p>詳細については、<a href="../../conformance/wcag/parsing.html">達成基準 4.1.1 の説明</a>を参照してください。</p>
 	</div> 
 </section>
 
@@ -188,7 +188,7 @@ ERROR(RSC-005): 30/accessible_epub_3.epub/EPUB/ch01.xhtml(91,19): Error while pa
 			
 			<pre class="console">&gt; java -jar epubcheck.jar -v 2.0 ...</pre>
 			
-			<p>EPUBCheckはパッケージドキュメントから正しいバージョンを自動的に判別するため、パッケージ化された出版物を検証するときにこの引数を指定する必要はありません。通常、この引数は<a href="#mode">モード引数</a>と組み合わせて、出版物内の個々のファイルを検証するのに使います。</p>
+			<p>EPUBCheckはパッケージドキュメントから正しいバージョンを自動的に判別するため、パッケージ化された出版物を検証するときにこの引数を指定する必要はありません。通常、この引数は<a href="#arg-mode">モード引数</a>と組み合わせて、出版物内の個々のファイルを検証するのに使います。</p>
 			
 			<p>バージョン引数には詳細な形式はありません。 --versionの引数は、インストールされている EPUBCheckのバージョンを表示するために使用されています。</p>
 		</dd>
@@ -197,7 +197,7 @@ ERROR(RSC-005): 30/accessible_epub_3.epub/EPUB/ch01.xhtml(91,19): Error while pa
 		<dd>
 			<p>EPUBCheckは、パッケージ化されたEPUBファイル以外についても実行できます。このような場合には、モード引数を用いて目的のファイル形式で検証されるように指定します。</p>
 			
-			<p>モード引数は通常、EPUB2パッケージドキュメントを検証するために次の例のように、<a href="#version">バージョン引数</a>とペアで使用されます。</p>
+			<p>モード引数は通常、EPUB2パッケージドキュメントを検証するために次の例のように、<a href="#arg-version">バージョン引数</a>とペアで使用されます。</p>
 			
 			<pre class="console">&gt; java -jar epubcheck.jar -mode opf -v 2.0 package.xml</pre>
 			

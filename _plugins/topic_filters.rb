@@ -4,9 +4,9 @@ module Jekyll
     	"<a href=\"#{path}\" class=\"breadcrumb\">#{label}</a>"
     end
     
-    def format_topic_li(topic, path)
+    def format_topic_li(topic, path, epub)
       
-      if topic[1]['subpath']
+      if topic[1]['subpath'] and !epub
       	url = path + topic[1]['subpath'] + topic[0] + '.html'
       
       elsif topic[1]['subpath-root']

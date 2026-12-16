@@ -231,7 +231,7 @@ ERROR(RSC-005): 30/accessible_epub_3.epub/EPUB/ch01.xhtml(91,19): Error while pa
 			those described above, are covered by other success criteria and should be reported under their
 			more applicable success criterion.</p>
 		
-		<p>For more information, refer to the <a href="../../wcag/parsing.html">explainer for success
+		<p>For more information, refer to the <a href="../../conformance/wcag/parsing.html">explainer for success
 			criterion 4.1.1</a>.</p>
 	</div> 
 </section>
@@ -273,7 +273,7 @@ ERROR(RSC-005): 30/accessible_epub_3.epub/EPUB/ch01.xhtml(91,19): Error while pa
 			
 			<p>It is not necessary to specify this argument when validating full publications as EPUBCheck
 				will automatically determine the correct version from the package document. It is typically
-				paired with the <a href="#mode">mode argument</a> to validate individual files within a
+				paired with the <a href="#arg-mode">mode argument</a> to validate individual files within a
 				publication.</p>
 			
 			<p>The version argument <strong>does not</strong> have a verbose form. The use of
@@ -286,7 +286,7 @@ ERROR(RSC-005): 30/accessible_epub_3.epub/EPUB/ch01.xhtml(91,19): Error while pa
 			<p>EPUBCheck is capable of running on more than just packaged EPUB files. The mode argument is
 				used in these cases to guide the program to the correct type of validation to perform.</p>
 			
-			<p>The mode argument is typically paired with a <a href="#version">version argument</a> as in
+			<p>The mode argument is typically paired with a <a href="#arg-version">version argument</a> as in
 				the following example for validating an EPUB 2 package document:</p>
 			
 			<pre class="console">> java -jar epubcheck.jar -mode opf -v 2.0 package.xml</pre>

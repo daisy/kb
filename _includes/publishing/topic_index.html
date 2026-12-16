@@ -28,7 +28,7 @@
 		<{{ hd }}>{{ category.last.title }}</{{ hd }}>
 		<ol role="list">
 			{% for topic in category.last.topics %}
-				{{ topic | format_topic_li: path }}
+				{{ topic | format_topic_li: path, include.epub }}
 			{% endfor %}
 		</ol>
 	</section>
@@ -39,7 +39,7 @@
 	
 	<ol role="list">
 		{% for topic in topics.topics %}
-			{{ topic | format_topic_li: path }}
+			{{ topic | format_topic_li: path, include.epub }}
 		{% endfor %}
 	</ol>
 	
