@@ -186,6 +186,10 @@ sub process_file {
 			$media_type = 'font/ttf';
 		}
 		
+		elsif ($ext eq 'xml') {
+			return;
+		}
+		
 		else {
 			$media_type = 'something/else';
 		}
@@ -334,7 +338,7 @@ sub build_list {
 		
 		else {
 			
-			if ($path =~ /index\.html/i or $path =~ /feed.xml/i) {
+			if ($path =~ /index\.html/i) {
 				next;
 			}
 			
