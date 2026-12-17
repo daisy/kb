@@ -1,0 +1,17 @@
+
+@import url('kb_src.css');
+
+div#col-wrapper {
+	display: block;
+	grid-template-columns: unset;
+}
+
+div#col-wrapper.two-col {
+	display: block;
+	grid-template-columns: unset;
+}
+
+#glossary nav#toc ol {
+	grid-template-columns: unset;
+}
+

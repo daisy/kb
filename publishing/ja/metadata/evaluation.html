@@ -7,35 +7,14 @@ canonical: https://kb.daisy.org/publishing/ja/metadata/evaluation.html
 appliesTo: ['EPUB3','EPUB2']
 layout: publishing/pages/topic
 addh4: true
+css: custom
 ---
-
-<style>
-	section > dl > dt {
-		font-weight: bold;
-		font-size: 110%;
-		padding-top: 2em;
-	}
-	section > dl > dd > dl > dt {
-		font-weight: bold;
-	}
-	blockquote {
-		margin-left: 1rem;
-	}
-	dl.conf-map dt, dl.conf-map dd {
-		margin-left: 2rem;
-	}
-	dl.conf-map dt {
-		margin-top: 1.5rem;
-	}
-	dl.conf-map {
-		font-size: 85%;
-	}
-</style>
 
 <section id="summary">
 	<h3>要約</h3>
 	<p>アクセシビリティ評価のメタデータを組み込むことで、適合性を開示し、評価者とその資格情報を識別します。</p>
 </section>
+
 <section id="ex">
 	<h3>例</h3>
 	
@@ -74,7 +53,8 @@ addh4: true
 &lt;/metadata&gt;</code></pre>
 	</figure>
 </section>
-<section id="faq">
+
+<section id="faq" class="eval">
 	<h3>よくある質問</h3>
 	<dl>
 		<dt id="faq-001">EPUB パッケージ ドキュメントで<code>a11y:</code>プレフィックスを宣言する必要がありますか?</dt>
@@ -85,7 +65,8 @@ addh4: true
 		</dd>
 	</dl>
 </section>
-<section id="desc">
+
+<section id="desc" class="eval">
 	<h3>解説</h3>
 
 	<p>評価メタデータは、アクセシビリティ規格に照らして出版物を評価した個人または組織に関する追加情報を提供します。また、出版物が準拠している規格を識別することもできます。</p>

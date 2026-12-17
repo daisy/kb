@@ -26,7 +26,7 @@ layout: publishing/pages/topic
 			<p>Do not prevent zooming by setting the <code>viewport/maximum-scale</code> property to a value less than "2.0".</p>
 		</li>
 		<li>
-			<p>Do not use the <code>meta-refresh</code> pragma directive with a value greater than "0". {{ "3.2.5" | wcag_link: site, page }}</p>
+			<p>Do not use the <code>meta-refresh</code> pragma directive with a value greater than "0". {{ "3.2.5" | wcag_link: site, page, 1 }}</p>
 		</li>
 	</ul>
 </section>
@@ -51,7 +51,7 @@ layout: publishing/pages/topic
 		</figcaption>
 		<pre id="ex-02-src" class="prettyprint linenums"><code>&lt;meta
       http-equiv="refresh"
-      content="0;url=new-page.html"/></code></pre>
+      content="0; url=new-page.html"/></code></pre>
 	</figure>
 </section>
 

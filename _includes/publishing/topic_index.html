@@ -4,7 +4,11 @@
 	{% assign hd = "h3" %}
 {% endif %}
 
-{% if page.language == "en" %}
+{% if site.epub and page.allTopics == nil %}
+	{% assign path = "" %}
+{% elsif site.epub %}
+	{% assign path = "" | append: include.category | append: "/" %}
+{% elsif page.language == "en" %}
 	{% assign path = "/publishing/docs/" | append: include.category | append: "/" %}
 {% else %}
 	{% assign path = "/publishing/" | append: page.language | append: "/" | append: include.category | append: "/"  %}
@@ -24,7 +28,7 @@
 		<{{ hd }}>{{ category.last.title }}</{{ hd }}>
 		<ol role="list">
 			{% for topic in category.last.topics %}
-				{{ topic | format_topic_li: path }}
+				{{ topic | format_topic_li: path, include.epub }}
 			{% endfor %}
 		</ol>
 	</section>
@@ -35,7 +39,7 @@
 	
 	<ol role="list">
 		{% for topic in topics.topics %}
-			{{ topic | format_topic_li: path }}
+			{{ topic | format_topic_li: path, include.epub }}
 		{% endfor %}
 	</ol>
 	

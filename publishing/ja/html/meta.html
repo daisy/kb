@@ -25,7 +25,7 @@ layout: publishing/pages/topic
 			<p><code>viewport/maximum-scale</code>プロパティを「2.0」未満の値に設定して（訳注：さらなる）ズームを妨げないでください。</p>
 		</li>
 		<li>
-			<p>「0」より大きい値を持つ<code>meta-refresh</code>プラグマディレクティブを使用しないでください。[[WCAG-3.2.5]]</p>
+			<p>「0」より大きい値を持つ<code>meta-refresh</code>プラグマディレクティブを使用しないでください。{{ "3.2.5" | wcag_link: site, page, 1 }}</p>
 		</li>
 	</ul>
 </section>
@@ -49,7 +49,7 @@ layout: publishing/pages/topic
 		</figcaption>
 		<pre id="ex-02-src" class="prettyprint linenums"><code>&lt;meta
       http-equiv="refresh"
-      content="0;url=new-page.html"/&gt;</code></pre>
+      content="0; url=new-page.html"/&gt;</code></pre>
 	</figure>
 </section>
 

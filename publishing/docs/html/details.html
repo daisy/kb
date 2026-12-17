@@ -16,8 +16,8 @@ layout: publishing/pages/topic
 <section id="tech">
 	<h3>Techniques</h3>
 	<ul>
-		<li>Use the <code>details</code> element to collapse additional information {{ "1.3.1" | wcag_link: site, page }}</li>
-		<li>Provide a meaningful label in the <code>summary</code> element {{ "2.4.6" | wcag_link: site, page }}</li>
+		<li>Use the <code>details</code> element to collapse additional information {{ "1.3.1" | wcag_link: site, page, 1 }}</li>
+		<li>Provide a meaningful label in the <code>summary</code> element {{ "2.4.6" | wcag_link: site, page, 1 }}</li>
 	</ul>
 </section>
 <section id="ex">
@@ -95,13 +95,14 @@ layout: publishing/pages/topic
 		label "Description". Avoid using generic labels like "details" as it requires the user to expand the
 		element and read some or all of the information to determine whether it is what they are looking for.</p>
 </section>
+
 {% include publishing/appliesto.html %}
 
 <section id="refs">
 	<h3>Related Links</h3>
 	<ul>
-		<li>KB &#8212; <a href="hidden.html">Hidden Content</a>
-		<li>KB &#8212; <a href="images-desc.html">Image Descriptions</a>
+		<li>KB &#8212; <a href="hidden.html">Hidden Content</a></li>
+		<li>KB &#8212; <a href="images-desc.html">Image Descriptions</a></li>
 		<li>MDN &#8212; <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details">&lt;details>:
 				The Details disclosure element</a></li>
 		<li>HTML &#8212; <a

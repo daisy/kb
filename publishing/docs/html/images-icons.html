@@ -8,38 +8,28 @@ appliesTo: ['Audiobooks*','EPUB3','EPUB2']
 relatedParent: html-images
 related: ['images-desc','images-deco','images-selection','images-animated']
 layout: publishing/pages/topic
+css: custom
 ---
 
-<style>
-	.min-ex {
-		max-width: 10rem;
-	}
-	.dark {
-		background-color: rgb(0,0,200);
-	}
-	.shrink {
-		height: 24px;
-		width: 24px;
-	}
-</style>
 <section id="summary">
 	<h3>Summary</h3>
 	<p>Ensure that icons are clearly and consistently labelled to identify their purpose.</p>
 </section>
+
 <section id="tech">
 	<h3>Techniques</h3>
 	<ul>
 		<li>
-			<p>Ensure icons are consistently identified. {{ "3.2.4" | wcag_link: site, page }}</p>
+			<p>Ensure icons are consistently identified. {{ "3.2.4" | wcag_link: site, page, 1 }}</p>
 		</li>
 		<li>
-			<p>Ensure sufficient contrast between the icon and the background. {{ "1.4.11" | wcag_link: site, page }}</p>
+			<p>Ensure sufficient contrast between the icon and the background. {{ "1.4.11" | wcag_link: site, page, 1 }}</p>
 		</li>
 		<li>
-			<p>Identify and label font icons. {{ "3.2.4" | wcag_link: site, page }}</p>
+			<p>Identify and label font icons. {{ "3.2.4" | wcag_link: site, page, 1 }}</p>
 		</li>
 		<li>
-			<p>If the icon is for a control, ensure it is at least 44 by 44 pixels in size. {{ "2.5.5" | wcag_link: site, page }}</p>
+			<p>If the icon is for a control, ensure it is at least 44 by 44 pixels in size. {{ "2.5.5" | wcag_link: site, page, 1 }}</p>
 		</li>
 	</ul>
 </section>
@@ -74,11 +64,11 @@ layout: publishing/pages/topic
 		</figcaption>
 		<p>The following example shows an icon with sufficient background contrast.</p>
 		<p class="min-ex">
-			<img src="../graphics/html/info.png" alt=""/>
+			<img src="../graphics/html/info.png" alt="">
 		</p>
 		<p>The following example shows the same icon with insufficient background contrast.</p>
 		<p class="min-ex dark">
-			<img src="../graphics/html/info.png" alt=""/>
+			<img src="../graphics/html/info.png" alt="">
 		</p>
 	</figure>
 	
@@ -107,10 +97,10 @@ layout: publishing/pages/topic
 		</figcaption>
 		
 		<p>The following example shows the AAA minimum target size of 44 by 44 pixels required in WCAG 2.1.</p>
-		<p class="min-ex"><img src="../graphics/html/info.png" alt="Image Description"/></p>
+		<p class="min-ex"><img src="../graphics/html/info.png" alt="Image Description"></p>
 			
 		<p>The following example shows the AA minimum target size of 24 by 24 pixels required in WCAG 2.2.</p>
-		<p class="min-ex"><img class="shrink" src="../graphics/html/info.png" alt="Image Description"/></p>
+		<p class="min-ex"><img class="shrink" src="../graphics/html/info.png" alt="Image Description"></p>
 	</figure>
 </section>
 <section id="desc">
@@ -146,6 +136,7 @@ layout: publishing/pages/topic
 		problem, authors can attach the ARIA role "img" and provide a label where the icon is inserted (see
 		<a href="#ex-03">example 3</a> above).</p>
 </section>
+
 {% include publishing/appliesto.html %}
 
 <section id="refs">

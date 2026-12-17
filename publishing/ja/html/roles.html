@@ -19,7 +19,7 @@ layout: publishing/pages/topic
 
 	<ul>
 		<li>
-			<p>ページ領域を識別します。[[WCAG-1.3.1]]</p>
+			<p>ページ領域を識別します。{{ "1.3.1" | wcag_link: site, page, 1 }}</p>
 		</li>
 	</ul>
 </section>
@@ -102,7 +102,7 @@ layout: publishing/pages/topic
 		<dd>
 			<p>いいえ、ランドマークは読者が出版物の主要なセクションに素早く移動できるように設計されているもので、目次の代わりとなるものではありません。</p>
 
-			<p><a href="dpub-aria/">DPUB-ARIA語彙</a>にセクションのロールが含まれていない場合、 <a href="https://www.w3.org/TR/wai-aria/#region"><code>region</code>ロール</a>を持つ新しいランドマークを定義する前に、ナビゲーションへの影響を考慮してください。ランドマークは目的地が列挙されている階層構造のないフラットなリストなので、リストに小見出しを詰め込みすぎても分かりにくくなるだけです。</p>
+			<p><a href="dpub-aria/index.html">DPUB-ARIA語彙</a>にセクションのロールが含まれていない場合、 <a href="https://www.w3.org/TR/wai-aria/#region"><code>region</code>ロール</a>を持つ新しいランドマークを定義する前に、ナビゲーションへの影響を考慮してください。ランドマークは目的地が列挙されている階層構造のないフラットなリストなので、リストに小見出しを詰め込みすぎても分かりにくくなるだけです。</p>
 		</dd>
 
 		<dt id="faq-002">タイトルのないセクションに<code>aria-label</code>または<code>title</code>を追加すると、ランドマークが作成されますか?</dt>

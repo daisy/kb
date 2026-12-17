@@ -6,13 +6,8 @@ category: ['fxl']
 canonical: https://kb.daisy.org/publishing/docs/fxl/img-spine.html
 appliesTo: ['EPUB3']
 layout: publishing/pages/topic
+css: custom
 ---
-
-<style>
-	pre {
-		font-size: 1.4rem;
-	}
-</style>
 
 <section id="overview">
 	<h3>Overview</h3>
@@ -51,7 +46,7 @@ layout: publishing/pages/topic
    &lt;/spine>
 &lt;/package></code></pre>
 	
-	<p>If the preceding example were validated with <a href="../validation/epubcheck.html">EPUBCheck</a>,
+	<p>If the preceding example were validated with <a href="../epub/validation/epubcheck.html">EPUBCheck</a>,
 		however, it would result in an error because JPEGs are not supported in the spine.</p>
 	
 	<p>To make the publication valid, a fallback to either an XHTML or SVG document must be specified on the

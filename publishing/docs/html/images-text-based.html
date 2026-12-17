@@ -21,9 +21,9 @@ layout: publishing/pages/topic
 	<h3>Techniques</h3>
 	
 	<ul>
-		<li>Use the <code>role</code> attribute value <code>img</code> to identify text-based images. {{ "1.3.1" | wcag_link: site, page }}</li>
-		<li>Provide alternative text and/or an extended description. {{ "1.1.1" | wcag_link: site, page }}</li>
-		<li>Ensure sufficient contrast between text and background. {{ "1.4.3" | wcag_link: site, page }}</li>
+		<li>Use the <code>role</code> attribute value <code>img</code> to identify text-based images. {{ "1.3.1" | wcag_link: site, page, 1 }}</li>
+		<li>Provide alternative text and/or an extended description. {{ "1.1.1" | wcag_link: site, page, 1 }}</li>
+		<li>Ensure sufficient contrast between text and background. {{ "1.4.3" | wcag_link: site, page, 1 }}</li>
 	</ul>
 </section>
 
@@ -152,7 +152,7 @@ layout: publishing/pages/topic
 			<pre class="prettyprint linenums"><code>&lt;p>The US capital
    &lt;span role="img" aria-label="answer field">__________&lt;span>
    is located on the Potomac River.&lt;/p></code></pre>
-			<p>While a field that expects a specific number of characters could be expressed like this:
+			<p>While a field that expects a specific number of characters could be expressed like this:</p>
 			<pre class="prettyprint linenums"><code>&lt;p>The quick brown 
    &lt;span role="img" aria-label="answer field - 3 letters">_ _ _&lt;span>
    jumped over the lazy dog.&lt;/p></code></pre>

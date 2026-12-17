@@ -296,8 +296,8 @@
 		"level": "A"
 	},
 	"2.5.5": {
-		"id": "target-size",
-		"name": "Target Size",
+		"id": "target-size-enhanced",
+		"name": "Target Size (Enhanced)",
 		"level": "AAA"
 	},
 	"2.5.6": {

@@ -19,13 +19,13 @@ layout: publishing/pages/topic
 	
 	<ul>
 		<li>
-			<p>ルート<code>html</code>要素に<code>lang</code>と<code>xml:lang</code>属性を設定します。[[WCAG-3.1.1]]</p>
+			<p>ルート<code>html</code>要素に<code>lang</code>と<code>xml:lang</code>属性を設定します。{{ "3.1.1" | wcag_link: site, page, 1 }}</p>
 		</li>
 		<li>
-			<p>デフォルトの言語が変更されるたびに、 <code>lang</code>と<code>xml:lang</code>属性を設定します。[[WCAG-3.1.2]]</p>
+			<p>デフォルトの言語が変更されるたびに、 <code>lang</code>と<code>xml:lang</code>属性を設定します。{{ "3.1.2" | wcag_link: site, page, 1 }}</p>
 		</li>
 		<li>
-			<p>言語コードが<a href="https://tools.ietf.org/html/bcp47">BCP 47</a>に準拠するようにします。[[WCAG-3.1.1]]</p>
+			<p>言語コードが<a href="https://tools.ietf.org/html/bcp47">BCP 47</a>に準拠するようにします。{{ "3.1.1" | wcag_link: site, page, 1 }}</p>
 		</li>
 	</ul>
 </section>
@@ -89,7 +89,7 @@ layout: publishing/pages/topic
 	
 	<p>ドキュメントのデフォルト言語を指定すると、外国語の用語や別の言語での会話や文章などのドキュメント内の変更も指定でき、支援技術がテキストを正しくレンダリングできるようになります（たとえば、正しい点字が表示されたり、その言語をレンダリングできる音声が使用されたりします）。</p>
 	
-	<p>ドキュメントのデフォルト言語を定義するには、 <code>lang</code>および<code>xml:lang</code>言語属性をルート<code>html</code>要素に添付する必要があります。これらの属性で定義される言語コードは、パッケージドキュメントのメタデータセクションの<code>dc:language</code>要素で指定された言語コードのいずれかと一致させる必要があります（詳細については<a href="#faq01">FAQを参照してください</a>）。</p>
+	<p>ドキュメントのデフォルト言語を定義するには、 <code>lang</code>および<code>xml:lang</code>言語属性をルート<code>html</code>要素に添付する必要があります。これらの属性で定義される言語コードは、パッケージドキュメントのメタデータセクションの<code>dc:language</code>要素で指定された言語コードのいずれかと一致させる必要があります（詳細については<a href="#faq-001">FAQを参照してください</a>）。</p>
 	
 	<p>言語属性を本文内の要素に付加すると、その要素内のテキスト コンテンツの言語が識別されます（つまり、言語の変更が識別されます）。</p>
 </section>

@@ -6,17 +6,9 @@ category: ['html']
 canonical: https://kb.daisy.org/publishing/ja/html/poetry.html
 appliesTo: ['EPUB3','EPUB2','Audiobooks*']
 layout: publishing/pages/topic
+css: custom
 ---
 
-<style>
-	blockquote {
-		font-style: italic;
-	}
-	.pre {
-		white-space: pre;
-	}
-</style>
-	
 <section id="summary">
 	<h3>要約</h3>
 	
@@ -27,7 +19,7 @@ layout: publishing/pages/topic
 	<h3>テクニック</h3>
 	
 	<ul>
-		<li>改行には<code>br</code>タグを使用します。[[WCAG-1.3.1]]</li>
+		<li>改行には<code>br</code>タグを使用します。{{ "1.3.1" | wcag_link: site, page, 1 }}</li>
 		<li>行の書式設定が追加で必要な場合は、<code>span</code>タグを使用します。</li>
 		<li>視覚的なレイアウトで意味を伝える詩には、説明を追加します。</li>
 	</ul>
@@ -42,7 +34,7 @@ layout: publishing/pages/topic
 			<p>詩の行には特別な書式設定は必要ないので、行末を識別するには<code>br</code>タグのみが必要です。節を区切るには<code>p</code>タグを使用します。</p>
 		</figcaption>
 		
-		<blockquote>
+		<blockquote class="poetry">
 			<h4>The Tyger</h4>
 			
 			<p class="stanza">Tyger Tyger, burning bright,<br>  							In the forests of the night;<br> 							What immortal hand or eye,<br> 							Could frame thy fearful symmetry?</p>
@@ -75,7 +67,7 @@ layout: publishing/pages/topic
 			<p>次の詩では、行のインデントを維持するために<code>span</code>タグを使用しています。間隔を維持するために、CSSの<code>white-space</code>プロパティを<code>pre</code>に設定しています。</p>
 		</figcaption>
 		
-		<blockquote>
+		<blockquote class="poetry">
 			<p>i will wade out<br> 							<span class="pre">               till my thighs are steeped in burning flowers</span><br> 							I will take the sun in my mouth<br> 							and leap into the ripe air<br> 							<span class="pre">                           Alive</span><br> 							<span class="pre">                                 with closed eyes</span><br> 							to dash against darkness<br> 							<span class="pre">                       in the sleeping curves of my body</span><br> 							Shall enter fingers of smooth mastery<br> 							with chasteness of sea-girls<br> 							<span class="pre">                             Will i complete the mystery</span><br> 							<span class="pre">                             of my flesh</span><br> 							I will rise<br> 							<span class="pre">            After a thousand years</span><br> 							lipping<br> 							flowers<br> 							<span class="pre">        And set my teeth in the silver of the moon</span></p>
 		</blockquote>
 		
@@ -170,7 +162,7 @@ flowers&lt;br/&gt;
 	
 	<p>たとえば、<code>p</code>要素は一般的にテキストの段落に関連付けられますが、HTMLではタグの意味が詩にも拡張されます。</p>
 	
-	<blockquote>
+	<blockquote class="poetry">
 		<p>段落は通常、一連のフレーズの内容です…が、より一般的なテーマのグループ化にも使用できます。たとえば、住所も段落ですし…詩のスタンザも同様です。</p>
 	</blockquote>
 	
@@ -183,7 +175,7 @@ flowers&lt;br/&gt;
 	
 	<p>このマークアップ パターンは基本的な詩には有効ですが、制限が多すぎる状況も数多くあります。詩では、意味を伝えるために視覚的なレイアウトが使用されることがよくあります。このような場合、テキストのインデントと配置を維持するためにCSSスタイルも必要になります（例<a href="#ex-02">2</a>と<a href="#ex-03">3</a>を参照）。</p>
 	
-	<p>視覚的な表現が使われた詩では、コンテンツを見ることができない人やレイアウト全体を見るのが難しい人のために、レイアウトの説明を提供することも重要です。これは、<a href="#faq-01">画像を使用しなければならない</a>ときだけでなく、レイアウトが意味を伝えるときはいつでも重要です。</p>
+	<p>視覚的な表現が使われた詩では、コンテンツを見ることができない人やレイアウト全体を見るのが難しい人のために、レイアウトの説明を提供することも重要です。これは、<a href="#faq-001">画像を使用しなければならない</a>ときだけでなく、レイアウトが意味を伝えるときはいつでも重要です。</p>
 </section>
 
 {% include publishing/appliesto.html %}

@@ -107,7 +107,7 @@ EPUBCheck completed</pre>
 		not allowed, as shown in the following screen grab of the file:</p>
 	
 	<img src="../../graphics/epubcheck/epubcheck-markup-error.png"
-		alt="A p tag is included after the closing body tag" width="450" />
+		alt="A p tag is included after the closing body tag" width="450" >
 	
 	<p>Unfortunately, not every message is as easy to understand as this one, and there are times when
 		EPUBCheck will not provide useful a line number or character offset (e.g., it often reports
@@ -231,7 +231,7 @@ ERROR(RSC-005): 30/accessible_epub_3.epub/EPUB/ch01.xhtml(91,19): Error while pa
 			those described above, are covered by other success criteria and should be reported under their
 			more applicable success criterion.</p>
 		
-		<p>For more information, refer to the <a href="../../wcag/parsing.html">explainer for success
+		<p>For more information, refer to the <a href="../../conformance/wcag/parsing.html">explainer for success
 			criterion 4.1.1</a>.</p>
 	</div> 
 </section>
@@ -251,7 +251,7 @@ ERROR(RSC-005): 30/accessible_epub_3.epub/EPUB/ch01.xhtml(91,19): Error while pa
 	<p>Many of EPUBCheck's arguments have both a verbose and compact form. The verbose form has two dashes
 		in front of the name, while the compact is a single dash followed by a letter. Having EPUBCheck
 		output usage messages can be accomplished either using the compact <code>-u</code> argument, as in
-		the last example, or the verbose <code>--usage</code>. 
+		the last example, or the verbose <code>--usage</code>.</p>
 	
 	<p>Although EPUBCheck includes many arguments that allow it to be run in different ways and for
 		different purposes, this section only identifies some of the most useful.</p>
@@ -273,7 +273,7 @@ ERROR(RSC-005): 30/accessible_epub_3.epub/EPUB/ch01.xhtml(91,19): Error while pa
 			
 			<p>It is not necessary to specify this argument when validating full publications as EPUBCheck
 				will automatically determine the correct version from the package document. It is typically
-				paired with the <a href="#mode">mode argument</a> to validate individual files within a
+				paired with the <a href="#arg-mode">mode argument</a> to validate individual files within a
 				publication.</p>
 			
 			<p>The version argument <strong>does not</strong> have a verbose form. The use of
@@ -286,7 +286,7 @@ ERROR(RSC-005): 30/accessible_epub_3.epub/EPUB/ch01.xhtml(91,19): Error while pa
 			<p>EPUBCheck is capable of running on more than just packaged EPUB files. The mode argument is
 				used in these cases to guide the program to the correct type of validation to perform.</p>
 			
-			<p>The mode argument is typically paired with a <a href="#version">version argument</a> as in
+			<p>The mode argument is typically paired with a <a href="#arg-version">version argument</a> as in
 				the following example for validating an EPUB 2 package document:</p>
 			
 			<pre class="console">> java -jar epubcheck.jar -mode opf -v 2.0 package.xml</pre>

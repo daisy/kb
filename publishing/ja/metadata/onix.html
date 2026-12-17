@@ -7,19 +7,8 @@ canonical: https://kb.daisy.org/publishing/ja/metadata/onix.html
 appliesTo: ['Audiobooks','EPUB3','EPUB2']
 layout: publishing/pages/topic
 addh4: true
+css: custom
 ---
-
-<style type="text/css">
-	dt {
-		font-weight: bold;
-		font-size: 95%;
-	}
-	blockquote {
-		font-size: 95%;
-		font-style: italic;
-		margin-left: 0;
-	}
-</style>
 
 <section id="summary">
 	<h3>要約</h3>
@@ -93,7 +82,7 @@ addh4: true
 <section id="faq">
 	<h3>よくある質問</h3>
 	
-	<dl>
+	<dl class="onix">
 		<dt id="faq-001">ONIX メッセージは EPUB コンテナに含める必要がありますか？</dt>
 		<dd>
 			<p>いいえ、ONIX メッセージは出版物のリソースではないため、コンテナーの外部でホストできます。リソースの外部ホスティングを検討する場合は、すべてのユーザー エージェントがインターネットに接続されているわけではないことを十分に考慮してください。アクセシブルなデバイスが、アクセシビリティ情報にアクセスできなくなる可能性があります。</p>

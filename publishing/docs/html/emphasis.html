@@ -20,8 +20,8 @@ layout: publishing/pages/topic
 	
 	<ul>
 		<li>Use semantic markup, such as <code>em</code> and <code>strong</code>, when emphasized
-			text conveys information important to the user (e.g., vocal stress, keywords). {{ "1.3.1" | wcag_link: site, page }}</li>
-		<li>Use CSS for purely stylistic uses of emphasis and bolding. {{ "1.3.1" | wcag_link: site, page }}</li>
+			text conveys information important to the user (e.g., vocal stress, keywords). {{ "1.3.1" | wcag_link: site, page, 1 }}</li>
+		<li>Use CSS for purely stylistic uses of emphasis and bolding. {{ "1.3.1" | wcag_link: site, page, 1 }}</li>
 	</ul>
 	
 	<p>Note that HTML 5 defines more precise uses for the <code>em</code>, <code>strong</code>, <code>i</code>
@@ -85,8 +85,8 @@ layout: publishing/pages/topic
 	
 	<table id="emph-expl">
 		<colgroup>
-			<col style="width: 10em;" />
-			<col style="width: 60em;" />
+			<col style="width: 10em;" >
+			<col style="width: 60em;" >
 		</colgroup>
 		<tr>
 			<th>Element/Propety</th>
@@ -116,7 +116,7 @@ layout: publishing/pages/topic
 		</tr>
 		<tr>
 			<td class="center">
-				<code class="property">font-style: italic</code><br />
+				<code class="property">font-style: italic</code><br >
 				<code class="property">font-weight: bold</code>
 			</td>
 			<td>The CSS properties for bolding and italics should be used whenever the use of bolding and italics

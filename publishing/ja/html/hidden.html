@@ -7,83 +7,8 @@ canonical: https://kb.daisy.org/publishing/ja/html/hidden.html
 appliesTo: ['Audiobooks*','EPUB3','EPUB2']
 layout: publishing/pages/topic
 addh4: true
+css: custom
 ---
-
-<style>
-	.summary {
-		font-size: 1.6rem;
-		float: right;
-		margin-left: 5rem;
-		border: 0.2rem solid rgb(220,235,255);
-		background-color: rgb(250,250,250);
-	}
-	.summary h5 {
-		text-indent: 1rem;
-		margin: 0;
-		background-color: rgb(240,240,240);
-		font-weight: normal;
-		color: rgb(0,0,0)
-	}
-	.summary ul {
-		list-style-type: none;
-		margin-left: 0;
-		padding: 0 1.2rem;
-	}
-	.summary .hd {
-		display: inline-block;
-		width: 10rem;
-		font-weight: bold;
-	}
-	.clip {
-		clip-path: inset(100%);
-		clip: rect(1px, 1px, 1px, 1px);
-		height: 1px;
-		overflow: hidden;
-		position: absolute;
-		white-space: nowrap;
-		width: 1px;
-	}
-	.zero-height-width {
-		height: 0;
-		width: 0;
-	}
-	.display-none {
-		display: none;
-	}
-	.visibility-hidden {
-		visibility: hidden;
-	}
-	.negative-indent {
-		text-indent: -9999px;
-	}
-	.abs-negative-indent {
-		text-indent: -9999px;
-		position: absolute;
-	}
-	.abs-position {
-		position: absolute;
-		left: -9999px;
-	}
-	.transparent {
-		opacity: 0;
-	}
-	.scale {
-		transform: scale(0);
-	}
-	.translate {
-		transform: translate(-9999px,0);
-	}
-	.color-match {
-		color: rgb(255,255,255);
-		background-color: rgb(255,255,255);
-	}
-	.white {
-		background-color: rgb(255,255,255);
-	}
-	ul.q {
-		list-style-type: none;
-	}
-</style>
 
 <script>
 	function toggleCSS(elem_id, class_name) {
@@ -303,7 +228,7 @@ width: 1px;
 			</ul>
 		</aside>
 		
-		<p>要素の<a href="https://www.w3.org/TR/CSS22/visudet.html#the-height-property"><code>height</code></a>と<a href="https://www.w3.org/TR/CSS22/visudet.html#the-width-property"><code>width</code></a>プロパティを<code>0</code>に設定することは、<a href="#clipping">クリッピング手法</a>に似ていますが、通常、支援技術ではサイズ指定のない要素のコンテンツは読み上げられません。</p>
+		<p>要素の<a href="https://www.w3.org/TR/CSS22/visudet.html#the-height-property"><code>height</code></a>と<a href="https://www.w3.org/TR/CSS22/visudet.html#the-width-property"><code>width</code></a>プロパティを<code>0</code>に設定することは、<a href="#clip">クリッピング手法</a>に似ていますが、通常、支援技術ではサイズ指定のない要素のコンテンツは読み上げられません。</p>
 		
 		<figure id="ex-hw0-01">
 			<figcaption>

@@ -6,53 +6,9 @@ category: ['html']
 canonical: https://kb.daisy.org/publishing/docs/html/separation.html
 appliesTo: ['Audiobooks*','EPUB3','EPUB2']
 layout: publishing/pages/topic
+css: custom
 ---
 
-<script>
-	var page_info = {
-		'category': 'html',
-		'appliesTo': ['Audiobooks*','EPUB3','EPUB2']
-	};
-</script>
-<style type="text/css">
-	@namespace epub 'http://www.idpf.org/2007/ops';
-	
-	aside[epub|type ~= 'sidebar'],
-	aside[epub\:type ~= 'sidebar']{
-		padding: 0.5em;
-		margin-left: 2em;
-		width: 25%;
-		max-width: 15em;
-		background-color: rgb(240, 240, 240);
-		border: solid 1px rgb(0, 0, 0);
-		float: right;
-	}
-	
-	aside[epub|type ~= 'sidebar'] h4,
-	aside[epub\:type ~= 'sidebar'] h4{
-		margin: 0em;
-		padding: 0em;
-	}
-	
-	aside[epub|type ~= 'warning'],
-	aside[epub\:type ~= 'warning']{
-		width: 80%;
-		background-color: rgb(255, 255, 255);
-		border: solid 2px rgb(200, 0, 0);
-		padding-top: 1em;
-	}
-	
-	aside[epub|type ~= 'warning'] h4,
-	aside[epub\:type ~= 'warning'] h4{
-		text-indent: 0.5em;
-		width: 4em;
-		margin: -1.5em 0em 0em 1em;
-		background-color: rgb(255, 255, 200);
-		border: solid 1px rgb(0, 0, 0);
-		color: rgb(0, 0, 0);
-	}
-</style>
-	
 <section id="summary">
 	<h3>Summary</h3>
 	
@@ -65,7 +21,7 @@ layout: publishing/pages/topic
 	
 	<ul>
 		<li>
-			<p>Ensure that color is not the primary means of conveying information. {{ "1.4.1" | wcag_link: site, page }}</p>
+			<p>Ensure that color is not the primary means of conveying information. {{ "1.4.1" | wcag_link: site, page, 1 }}</p>
 		</li>
 	</ul>
 </section>

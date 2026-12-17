@@ -7,5 +7,7 @@ layout: publishing/two-col-body
 	
 	{{content}}
 	
+	{% unless site.epub %}
 	<p class="backtotop"><a href="#">{{ site.data[page.language].ui.footer.top }}</a></p>
+	{% endunless %}
 </section>

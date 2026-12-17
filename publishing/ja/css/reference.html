@@ -6,68 +6,8 @@ category: ['css']
 canonical: https://kb.daisy.org/publishing/ja/css/reference.html
 appliesTo: ['Audiobooks*','EPUB3','EPUB2']
 layout: publishing/pages/topic
+css: custom
 ---
-
-<style>
-	table,
-	th,
-	td{
-		border: none;
-	}
-	table{
-		width: 95%;
-		border-bottom: 1px solid rgb(0, 0, 0);
-	}
-	
-	tr{
-		border-top: 1px solid rgb(0, 100, 0);
-	}
-	
-	tr:hover{
-		background-color: rgb(255, 255, 200);
-	}
-	
-	th{
-		color: rgb(0, 0, 0);
-		background-color: rgb(236, 236, 236);
-	}
-	
-	td{
-		vertical-align: top;
-		padding: 0.4em;
-	}
-	
-	td.property{
-		font-size: 90%;
-		font-weight: bold;
-		color: rgb(150, 150, 150);
-		width: 12em;
-		padding: 0.5em;
-		border-right: 1px dashed rgb(0, 0, 200);
-	}
-	
-	td.property ul{
-		margin: 0em;
-		padding: 0em;
-	}
-	
-	td ul{
-		margin: 0em;
-		padding: 0em 0em 0em 1.3em;
-	}
-	
-	ul.nobull{
-		list-style-type: none;
-	}
-	
-	td.issues{
-		padding-left: 1em;
-	}
-	
-	td li{
-		padding-bottom: 0.5em;
-	}
-</style>
 
 <section id="usage">
 	<p>このページに記載されているCSSプロパティは、コンテンツを視覚的にレンダリングするEPUB3ユーザーエージェントによってサポートされることが期待されますが、必須ではありません。ここに記載されていないプロパティも引き続き使用できます（例えば、進化するCSS3モジュールから）が、コンテンツ製作者は、このようなプロパティを使用する場合には、レンダリングとアクセシビリティへの影響を慎重に評価する必要があります。</p>
@@ -76,7 +16,7 @@ layout: publishing/pages/topic
 <section>
 	<h3>CSS 2.1</h3>
 
-	<table>
+	<table class="custom">
 		<thead>
 			<tr>
 				<th>プロパティ</th>
@@ -651,7 +591,7 @@ layout: publishing/pages/topic
 <section id="css21classes">
 	<h3>CSS 2.1 疑似クラス（Pseudo-Classes）</h3>
 
-	<table>
+	<table class="custom">
 		<thead>
 			<tr>
 				<th>疑似クラス</th>
@@ -694,7 +634,7 @@ layout: publishing/pages/topic
 <section id="css21elements">
 	<h3>CSS 2.1 疑似要素（Pseudo-Elements）</h3>
 
-	<table>
+	<table class="custom">
 		<thead>
 			<tr>
 				<th>擬似要素</th>
