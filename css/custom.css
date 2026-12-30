@@ -1,0 +1,448 @@
+/* html/separation.html */
+@namespace epub 'http://www.idpf.org/2007/ops';
+
+/* script/pe.html */
+@font-face{
+    font-family: 'Bloody';
+    src: url(/fonts/BLOODY.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* page-specific css requirements */
+
+/* conformance/wcag.html */
+dl.custom {
+	margin-left: 2rem;
+}
+
+dl.custom dt {
+	font-weight: bold;
+}
+
+dl.custom dd > ol {
+	margin-left: 0;
+	padding-left: 0;
+}
+
+/* conformance/index.html */
+nav.wcag-sc li {
+	padding: 1rem 0;
+}
+
+/* css/contrast.html
+ * css/test-spacing.html
+ */
+.figlabel {
+	font-weight: bold;
+}
+
+/* css/reference.html */
+table.custom,
+table.custom th,
+table.custom td{
+	border: none;
+}
+
+table.custom {
+	width: 95%;
+	border-bottom: 1px solid rgb(0, 0, 0);
+}
+
+table.custom tr {
+	border-top: 1px solid rgb(0, 100, 0);
+}
+
+table.custom tr:hover {
+	background-color: rgb(255, 255, 200);
+}
+
+table.custom th {
+	color: rgb(0, 0, 0);
+	background-color: rgb(236, 236, 236);
+}
+
+table.custom td {
+	vertical-align: top;
+	padding: 0.4em;
+}
+
+table.custom td.property {
+	font-size: 90%;
+	font-weight: bold;
+	color: rgb(150, 150, 150);
+	width: 12em;
+	padding: 0.5em;
+	border-right: 1px dashed rgb(0, 0, 200);
+}
+
+td.property ul{
+	margin: 0em;
+	padding: 0em;
+}
+
+table.custom td ul{
+	margin: 0em;
+	padding: 0em 0em 0em 1.3em;
+}
+
+table.custom ul.nobull{
+	list-style-type: none;
+}
+
+table.custom td.issues{
+	padding-left: 1em;
+}
+
+table.custom td li{
+	padding-bottom: 0.5em;
+}
+
+/* epub/cmt.html */
+table.cmt { min-width: 60%; }
+table.cmt th, 
+table.cmt td { text-align: center; }
+
+/* epub/language.html */
+div.note pre {
+	margin-left: 1rem;
+	border-left: none !important;
+}
+
+/* fxl/aside.html */
+aside.applies-to {
+	margin-top: -8.9rem !important;
+}
+
+/* html/dropcaps.html */
+p.first {
+	margin-left: 5rem;
+}
+
+p.first::first-letter {
+	float: left;
+	font-size: 3em;
+	line-height: 1;
+	padding-right: 0.1em;
+}
+
+/* html/hidden.html */
+.summary {
+	font-size: 1.6rem;
+	float: right;
+	margin-left: 5rem;
+	border: 0.2rem solid rgb(220,235,255);
+	background-color: rgb(250,250,250);
+}
+
+.summary h5 {
+	text-indent: 1rem;
+	margin: 0;
+	background-color: rgb(240,240,240);
+	font-weight: normal;
+	color: rgb(0,0,0)
+}
+
+.summary ul {
+	list-style-type: none;
+	margin-left: 0;
+	padding: 0 1.2rem;
+}
+
+.summary .hd {
+	display: inline-block;
+	width: 10rem;
+	font-weight: bold;
+}
+
+.clip {
+	clip-path: inset(100%);
+	clip: rect(1px, 1px, 1px, 1px);
+	height: 1px;
+	overflow: hidden;
+	position: absolute;
+	white-space: nowrap;
+	width: 1px;
+}
+
+.zero-height-width {
+	height: 0;
+	width: 0;
+}
+
+.display-none {
+	display: none;
+}
+
+.visibility-hidden {
+	visibility: hidden;
+}
+
+.negative-indent {
+	text-indent: -9999px;
+}
+
+.abs-negative-indent {
+	text-indent: -9999px;
+	position: absolute;
+}
+
+.abs-position {
+	position: absolute;
+	left: -9999px;
+}
+
+.transparent {
+	opacity: 0;
+}
+
+.scale {
+	transform: scale(0);
+}
+
+.translate {
+	transform: translate(-9999px,0);
+}
+
+.color-match {
+	color: rgb(255,255,255);
+	background-color: rgb(255,255,255);
+}
+
+.white {
+	background-color: rgb(255,255,255);
+}
+
+ul.q {
+	list-style-type: none;
+}
+
+/* html/images-icons.html */
+
+.min-ex {
+	max-width: 10rem;
+}
+.dark {
+	background-color: rgb(0,0,200);
+}
+.shrink {
+	height: 24px;
+	width: 24px;
+}
+
+/* html/poetry.html */
+blockquote.poetry {
+	font-style: italic;
+}
+.pre {
+	white-space: pre;
+}
+
+/* html/separation.html */
+
+aside[epub|type ~= 'sidebar'],
+aside[epub\:type ~= 'sidebar']{
+	padding: 0.5em;
+	margin-left: 2em;
+	width: 25%;
+	max-width: 15em;
+	background-color: rgb(240, 240, 240);
+	border: solid 1px rgb(0, 0, 0);
+	float: right;
+}
+
+aside[epub|type ~= 'sidebar'] h4,
+aside[epub\:type ~= 'sidebar'] h4{
+	margin: 0em;
+	padding: 0em;
+}
+
+aside[epub|type ~= 'warning'],
+aside[epub\:type ~= 'warning']{
+	width: 80%;
+	background-color: rgb(255, 255, 255);
+	border: solid 2px rgb(200, 0, 0);
+	padding-top: 1em;
+}
+
+aside[epub|type ~= 'warning'] h4,
+aside[epub\:type ~= 'warning'] h4{
+	text-indent: 0.5em;
+	width: 4em;
+	margin: -1.5em 0em 0em 1em;
+	background-color: rgb(255, 255, 200);
+	border: solid 1px rgb(0, 0, 0);
+	color: rgb(0, 0, 0);
+}
+
+/* html/tables-headers.html
+ * html/tables-scope.html 
+ */
+table.tables {
+	width: 80%;
+}
+table.tables td {
+	text-align: center;
+}
+
+/* metadata/evaluation.html */
+section#faq.eval > dl > dt {
+	font-weight: bold;
+	font-size: 110%;
+	padding-top: 2em;
+}
+section#faq.eval > dl > dd > dl > dt {
+	font-weight: bold;
+}
+section#desc.eval blockquote {
+	margin-left: 1rem;
+}
+dl.conf-map dt, dl.conf-map dd {
+	margin-left: 2rem;
+}
+dl.conf-map dt {
+	margin-top: 1.5rem;
+}
+dl.conf-map {
+	font-size: 85%;
+}
+
+/* metadata/onix/codelist-143/index.html
+ * metadata/onix/codelist-196/index.html
+ * metadata/onix/codelist-81/index.html
+ * metadata/onix/index.html
+ */
+
+dl.onix dt {
+	font-weight: bold;
+	font-size: 95%;
+}
+
+/* new/index.html */
+div#archive {
+	font-weight: bold;
+	text-transform: uppercase;
+	border-top: 0.1rem solid rgb(200, 200, 200);
+	border-bottom: 0.1rem solid rgb(200, 200, 200);
+	padding-top: 1rem;
+	padding-bottom: 1rem;
+}
+div#archive ol {
+	list-style-type: '-  ';
+}
+a.rss {
+	width: 24px;
+	display: block;
+	position: absolute;
+	top: 7.5rem;
+	left: 28.3rem;
+}
+
+@media screen and (max-width: 600px) {
+	a.rss {
+		position: relative;
+		top: unset;
+		left: unset;
+	}
+}
+
+/* script/controls.html */
+div#sc015-ex01-controls {
+	margin-left: 5em;
+	padding: 0.2em;
+	width: 7em;
+	text-align: center;
+	border: 1px solid rgb(0, 0, 0);
+	background-color: rgb(243, 243, 243)
+}
+
+div#sc015-ex01-controls img {
+	display: inline;
+}
+
+/* script/pe.html */
+span#secret{
+	color: rgb(255, 0, 0);
+}
+
+div#revealed{
+	width: 100%;
+	text-align: center;
+}
+
+span.letter{
+	font-family: "Bloody";
+	font-size: 240%;
+	font-weight: bold;
+	color: rgb(255, 0, 0);
+	text-shadow: rgb(0, 0, 0) 1px 1px 2px;
+	animation: bleedin 2s;
+	-moz-animation: bleedin 2s;
+	-webkit-animation: bleedin 2s;
+}
+
+@keyframes bleedin
+{
+	from { font-weight: normal; font-size: 0%; background: rgb(255,0,0); text-shadow: rgb(0,0,0) 1px 1px 50px; }
+	to { font-weight: bold; font-size: 240%; background: rgb(255,255,255); text-shadow: rgb(0,0,0) 1px 1px 2px; }
+}
+
+@-moz-keyframes bleedin
+{
+	from { font-weight: normal; font-size: 0%; background: rgb(255,0,0); text-shadow: rgb(0,0,0) 1px 1px 50px; }
+	to { font-weight: bold; font-size: 240%; background: rgb(255,255,255); text-shadow: rgb(0,0,0) 1px 1px 2px; }
+}
+
+@-webkit-keyframes bleedin
+{
+	from { font-weight: normal; font-size: 0%; background: rgb(255,0,0); text-shadow: rgb(0,0,0) 1px 1px 50px; }
+	to { font-weight: bold; font-size: 240%; background: rgb(255,255,255); text-shadow: rgb(0,0,0) 1px 1px 2px; }
+}
+
+/* sync-media/overlays.html */
+table.elemDef {
+	border: 1px solid black;
+	border-collapse: collapse;
+}
+
+table.elemDef thead {
+	background-color: rgb(240,240,240);
+}
+
+table.elemDef th {
+	font-size: 90%;
+	padding: 0.25em;
+}
+
+table.elemDef td {
+	border-style: solid;
+	border-color: rgb(0,0,0);
+	border-width: 1px 0 0 0;
+	vertical-align: top;
+}
+
+table.elemDef a {
+	font-weight: bold;
+}
+
+td.root {
+	padding-left: 0.5em;
+}
+
+td.firstChild {
+	padding-left: 2em;
+}
+
+td.secondChild {
+	padding-left: 3em;
+}
+
+td.thirdChild {
+	padding-left: 4em;
+	padding-right: 1em;
+}
+
+td.use {
+	max-width: 25em;
+	padding: 0.25em 2em;
+}
