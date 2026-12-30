@@ -15,3 +15,23 @@ div#col-wrapper.two-col {
 	grid-template-columns: unset;
 }
 
+div#body > * {
+	max-width: unset;
+}
+
+div#body > section,
+div#body > details {
+	margin-left: unset;
+	margin-right: unset;
+}
+
+div.category {
+	margin: unset;
+	margin-left: unset;
+}
+
+h2 {
+	padding: unset;
+	margin: unset;
+}
+

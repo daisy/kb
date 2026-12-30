@@ -11,7 +11,7 @@ use List::Util qw(any);
 use Time::Piece;
 
 my $root_dir = getcwd() . '/';
-my $site_dir = $root_dir . '/_site/publishing/docs/';
+my $site_dir = $root_dir . '_site/publishing/docs/';
 my $epub_dir = $root_dir . 'kb_pub/';
 my $content_dir = $epub_dir . 'EPUB/';
 
@@ -27,14 +27,19 @@ my @manifest;
 my @spine;
 my $counter = 1;
 
-# process the content
-find({
-		wanted => \&process_file,
-		preprocess => \&root_files
-	},
-	$site_dir
-);
+my @content_dirs = ('', 'conformance', 'css', 'epub', 'fxl', 'html', 'metadata', 
+			'navigation', 'script', 'sync-media', 'text-to-speech', 'new', 
+			'reporting', 'contribute', 'glossary');
 
+foreach my $dir (@content_dirs) {
+	# process the content
+	find({
+			wanted => \&process_file,
+			preprocess => \&root_files
+		},
+		$site_dir . $dir
+	);
+}
 
 
 # write the nav doc
@@ -66,20 +71,14 @@ print_file($nav_file, $nav);
 push @manifest, '<item id="nav" href="nav.html" media-type="application/xhtml+xml" properties="nav" />';
 
 
+my @res_dirs = ($root_dir . 'css', $root_dir . 'js', $root_dir . 'fonts', $site_dir . 'graphics');
 
-# copy css
-my $css_dir = $root_dir . 'css/';
-find(\&process_file, $css_dir);
+foreach my $dir (@res_dirs) {
+	my $res_dir = $dir . '/';
+	find(\&process_file, $res_dir);
+}
 
-# copy js
-my $js_dir = $root_dir . 'js/';
-find(\&process_file, $js_dir);
-
-# copy fonts
-my $font_dir = $root_dir . 'fonts/';
-find(\&process_file, $font_dir);
-
-#write the package document
+# write the package document
 
 my $modified = gmtime->datetime . 'Z';
 
@@ -130,8 +129,20 @@ print_file($epub_dir . 'META-INF/container.xml', $container);
 
 
 sub root_files {
+	
+	my $top_dir = $File::Find::topdir . '/';
+	
 	my @roots = grep { /^(index|overview)\.html/i } @_;
-	my @others  = grep { !/^(index|overview)\.html/i } @_;
+	
+	my @others;
+	
+	if ($top_dir eq $site_dir) {
+		@others = grep { !/^(index|overview)\.html/i and -f $_ } @_;
+	}
+	
+	else {
+		@others = grep { !/^(index|overview)\.html/i } @_;
+	}
 	
 	return (sort(@roots), sort(@others));
 }
@@ -145,10 +156,6 @@ sub process_file {
 	
 	my $src = $File::Find::name;
 	my $path = $src;
-	
-	if ($path =~m#/(contribute|search)#i) {
-		return;
-	}
 	
 	if ($path =~ m#kb/(css|js|fonts)#i) {
 		$path =~ s#$root_dir#common/#i;
@@ -294,8 +301,15 @@ sub print_file {
 
 
 sub create_nav_doc {
-	my $dir_tree = get_directory_tree($content_dir);
-	return build_list($dir_tree);
+	
+	my @dir_tree;
+	
+	for (my $i = 1; $i < $#content_dirs + 1; $i++) {
+		my $dir = get_directory_tree($content_dir . $content_dirs[$i]);
+		push @dir_tree, $dir;
+	}
+	
+	return build_list(\@dir_tree);
 }
 
 sub build_list {
@@ -305,28 +319,33 @@ sub build_list {
 	
 	my $nav_list = '';
 	
-	my @index = grep { (ref($_) eq '') and ($_ =~ /index\.html/i) } @dir_tree;
-	
-	my $strip_path = $content_dir . '/';
+	my @index = grep { (ref($_) eq '') && ($_ =~ m#/(index|overview)\.html#i) } @dir_tree;
 	
 	if (@index) {
-		my $file = read_text($index[0], 'UTF-8', 'auto');
+	
+		foreach my $path (@index) {
 		
-		my $title = 'Title not found';
-		
-		if ($file =~ m#<h2.*?>(.*?)</h2>#s) {
-			$title = $1;
-		}
-		(my $href = $index[0]) =~ s/$strip_path//i;
-		
-		$nav_list .= "\t" . '<li><a href="' . $href . '">' . $title . "</a>";
-		
-		if ($recurse and (scalar(@dir_tree) > 1)) {
-			$nav_list .= "\n<ol>\n";
-		}
-		
-		else {
-			$nav_list .= "</li>\n";
+			my $is_index = ($path =~ /overview/i) ? 0 : 1;
+			
+			my $file = read_text($path, 'UTF-8', 'auto');
+			
+			my $title = 'Title not found';
+			
+			if ($file =~ m#<h2[^>]*>(.*?)</h2>#s) {
+				$title = $1;
+			}
+			
+			(my $href = $path) =~ s/$content_dir//i;
+			
+			$nav_list .= "\t" . '<li><a href="' . $href . '">' . $title . "</a>";
+			
+			if ($is_index and $recurse and (scalar(@dir_tree) > 1)) {
+				$nav_list .= "\n<ol>\n";
+			}
+			
+			else {
+				$nav_list .= "</li>\n";
+			}
 		}
 	}
 	
@@ -338,7 +357,7 @@ sub build_list {
 		
 		else {
 			
-			if ($path =~ /index\.html/i) {
+			if ($path =~ m#/(index|overview)\.html#i) {
 				next;
 			}
 			
@@ -346,11 +365,11 @@ sub build_list {
 			
 			my $title = 'Title not found';
 			
-			if ($file =~ m#<h2.*?>(.*?)</h2>#s) {
+			if ($file =~ m#<h2[^>]*>(.*?)</h2>#s) {
 				$title = $1;
 			}
 			
-			(my $href = $path) =~ s/$strip_path//i;
+			(my $href = $path) =~ s/$content_dir//i;
 			
 			$nav_list .= "\t" . '<li><a href="' . $href . '">' . $title . "</a></li>\n";
 		}
@@ -373,10 +392,6 @@ sub get_directory_tree {
 
     my ($dir) = @_;
     
-    if ($dir =~ m#[\\/]graphics#i) {
-    	return;
-    }
-    
     opendir(my $dh, $dir) or die "Cannot open $dir: $!";
  	   my @entries = sort { (-d "$dir/$a") <=> (-d "$dir/$b") || $a cmp $b } grep { $_ ne '.' && $_ ne '..' } readdir($dh);
     closedir($dh);
@@ -388,9 +403,11 @@ sub get_directory_tree {
         my $full_path = $dir . '/' . $entry;
         
         if (-d $full_path) {
-            my $tree = get_directory_tree($full_path);
-            if ($tree) {
-            	push @tree, $tree;
+            
+            my $tree_part = get_directory_tree($full_path);
+            
+            if ($tree_part) {
+            	push @tree, $tree_part;
             }
         }
         

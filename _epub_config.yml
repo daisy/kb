@@ -1,2 +1,11 @@
-
 epub: true
+exclude:
+ - publishing/docs/conformance/wcag/accessible-authentication-no-exception.html
+ - publishing/docs/conformance/wcag/accessible-authentication.html
+ - publishing/docs/epub/fixed-layouts.html
+ - publishing/docs/html/hgroup.html
+ - publishing/docs/html/images.html
+ - publishing/docs/html/tables.html
+ - publishing/docs/metadata/onix.html
+ - publishing/docs/metadata/schema-org.html
+ - publishing/docs/script/aria.html
